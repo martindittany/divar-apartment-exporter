@@ -1,0 +1,7 @@
+.venv/
+WallScrapper-master/
+__pycache__/
+output/
+*.xlsx
+*.csv
+.env*
